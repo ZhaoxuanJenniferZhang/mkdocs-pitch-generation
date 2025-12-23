@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: pitch-generation-poc
+  title: Pitch Generation POC
+  description: AI-powered pitch deck generator that creates customized presentations based on user requirements, themes, and content
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: ZhaoxuanJenniferZhang/mkdocs-pitch-generation
+  tags:
+    - poc
+    - ai
+    - pitch
+    - presentation
+    - generative-ai
+spec:
+  type: documentation
+  lifecycle: experimental
+  owner: guests
